@@ -1,4 +1,4 @@
-### IntelliJ IDEA ###
+git commit -m "Primeiro exercicio"### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
