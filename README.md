@@ -16,10 +16,10 @@ Me tornar programador Java, estudando com constância e sem pressa.
 Mostra meu nome e minha meta no console usando variáveis.
 
 ### 🛎️ 2. Recepção (`Recepcao.java` e `Recepcao2.java`)
-Programa que pergunta nome e idade, e mostra quantos anos a pessoa terá daqui a 10 anos.
-- ✅ Valida texto no lugar de número.
+Programa que pergunta idade e nome, e mostra quantos anos a pessoa terá daqui a 10 anos.
+- ✅ Recusa texto no lugar de número.
 - ✅ Recusa idade negativa e nome vazio.
-- ✅ Repete a pergunta até receber uma resposta válida.
+- ✅ Repete só a pergunta que deu erro: idade e nome têm cada um o seu loop.
 
 ## 🧠 O que aprendi
 - 🔧 `javac` compila e `java` executa.
@@ -30,9 +30,10 @@ Programa que pergunta nome e idade, e mostra quantos anos a pessoa terá daqui a
 - 🔄 `Integer.parseInt()` transforma texto em número.
 - 🪂 `try/catch` evita que o programa quebre com erros previstos.
 - 🏠 Escopo: a variável só existe dentro das chaves onde nasceu.
+- 🏷️ Valor inicial como `-1` marca "ainda não preenchido".
 - 🔁 `while` repete, `break` sai do loop e `continue` pula para a próxima volta.
 - 🤔 `if` com condição entre parênteses e `isBlank()` para textos vazios.
 - 📸 Git: `add`, `commit` e `push`.
 
 ## 🔜 Próximos passos
-- Separar idade e nome em dois loops independentes.
+- Escolher um novo assunto e começar um projeto pequeno.
