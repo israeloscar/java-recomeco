@@ -20,7 +20,7 @@ Programa que pergunta idade e nome, e mostra quantos anos a pessoa terá daqui a
 - ✅ Recusa texto no lugar de número.
 - ✅ Recusa idade negativa e nome vazio.
 - ✅ Repete só a pergunta que deu erro: idade e nome têm cada um o seu loop.
-
+- 
 ## 🧠 O que aprendi
 - 🔧 `javac` compila e `java` executa.
 - 🚪 `main` é a porta de entrada do programa.
