@@ -5,8 +5,9 @@ public class Recepcao3 {
         Scanner sc = new Scanner(System.in);
         int idade = lerIdade(sc);
         String nome = lerNome(sc);
-        int idadeFutura = calcularIdadeFutura(idade);
-        System.out.println("Olá, " + nome + "! Daqui a 10 anos você terá: " + idadeFutura + " anos.");
+        int numeroDeAnos = lerAnos(sc);
+        int idadeFutura = calcularIdadeFutura(idade, numeroDeAnos);
+        System.out.println("Olá, " + nome + "! Daqui a " + numeroDeAnos + " anos você terá: " + idadeFutura + " anos.");
 
         sc.close();
     }
@@ -44,7 +45,26 @@ public class Recepcao3 {
         }
     }
 
-    static int calcularIdadeFutura(int idade) {
-        return idade + 10;
+    static int lerAnos(Scanner sc) {
+
+        while (true) {
+            try {
+                System.out.print("Daqui a quantos anos você quer saber sua idade: ");
+                int anos = Integer.parseInt(sc.nextLine());
+
+                if (anos < 0) {
+                    System.out.println("Erro, número negativo!");
+                    continue;
+                }
+                return anos;
+            } catch (NumberFormatException e) {
+                System.out.println("Digite apenas números");
+            }
+
+        }
+    }
+
+    static int calcularIdadeFutura(int idade, int numeroDeAnos) {
+        return idade + numeroDeAnos;
     }
 }
