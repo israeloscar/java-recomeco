@@ -56,7 +56,7 @@ O `main` ficou curto e se lê quase como uma história.
 - Quando dois métodos são quase iguais, o que muda vira parâmetro e sobra um método só.
 
 **Git**
-- `add` separa o que vai no registro, `commit` grava e `push` envia para o GitHub.
+- `add` separa o que vai no registro, `commit` grava e `push` envia para o GitHub
 
 ## Próximos passos
 

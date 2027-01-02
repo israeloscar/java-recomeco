@@ -19,7 +19,7 @@ public class Recepcao3 {
                 int numero = Integer.parseInt(sc.nextLine());
 
                 if (numero < 0) {
-                    System.out.println(avisoDeNegativo);
+                    System.out.print(avisoDeNegativo);
                     continue;
                 }
                 return numero;
