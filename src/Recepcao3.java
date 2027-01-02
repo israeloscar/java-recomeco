@@ -3,27 +3,26 @@ import java.util.Scanner;
 public class Recepcao3 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int idade = lerIdade(sc);
+        int idade = lerNumero(sc, "Qual é a sua idade: ", "Erro, idade negativa!");
         String nome = lerNome(sc);
-        int numeroDeAnos = lerAnos(sc);
+        int numeroDeAnos = lerNumero(sc, "Daqui a quantos anos você quer saber sua idade: ", "Erro, número negativo!");
         int idadeFutura = calcularIdadeFutura(idade, numeroDeAnos);
         System.out.println("Olá, " + nome + "! Daqui a " + numeroDeAnos + " anos você terá: " + idadeFutura + " anos.");
 
         sc.close();
     }
 
-    static int lerIdade(Scanner sc) {
-
+    static int lerNumero(Scanner sc, String pergunta, String avisoDeNegativo) {
         while (true) {
             try {
-                System.out.print("Qual é a sua idade: ");
-                int idade = Integer.parseInt(sc.nextLine());
+                System.out.print(pergunta);
+                int numero = Integer.parseInt(sc.nextLine());
 
-                if (idade < 0) {
-                    System.out.println("Erro, idade negativa!");
+                if (numero < 0) {
+                    System.out.println(avisoDeNegativo);
                     continue;
                 }
-                return idade;
+                return numero;
             } catch (NumberFormatException e) {
                 System.out.println("Digite apenas números");
             }
@@ -41,25 +40,6 @@ public class Recepcao3 {
                 continue;
             }
             return nome;
-
-        }
-    }
-
-    static int lerAnos(Scanner sc) {
-
-        while (true) {
-            try {
-                System.out.print("Daqui a quantos anos você quer saber sua idade: ");
-                int anos = Integer.parseInt(sc.nextLine());
-
-                if (anos < 0) {
-                    System.out.println("Erro, número negativo!");
-                    continue;
-                }
-                return anos;
-            } catch (NumberFormatException e) {
-                System.out.println("Digite apenas números");
-            }
 
         }
     }
